@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cfb82930604aa284dadc3cf47f829a63
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 317042
+  packageName: URP Complete VFX Bundle
+  packageVersion: 1.0.0
+  assetPath: Assets/Vefects/Slime VFX URP/Slime/Shared/Skeletal/SK_Slime_Cube_01_HD.controller
+  uploadId: 752243
